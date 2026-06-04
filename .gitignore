@@ -1,0 +1,81 @@
+# ── Pretrained model weights (too large for GitHub) ──────────────
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# ── Raw and processed datasets ───────────────────────────────────
+data/10x_human_breast_cancer/
+data/xenium*/
+# Keep data/demo/ — small files committed for reproducibility
+!data/demo/
+!data/demo/**
+
+# Large image files
+*.tif
+*.tiff
+*.ome
+*.h5
+*.tar.gz
+*.zip
+*.cloupe
+
+# ── iStar pipeline outputs ───────────────────────────────────────
+# Per-sample working directories (generated at runtime)
+*/embeddings-hist*.pickle
+*/embeddings-hist-raw.pickle
+*/embeddings-gene.pickle
+*/cnts-super/
+*/cnts-clustered/
+*/clusters-hist/
+*/clusters-gene/
+*/states/
+*/spots/
+*/training-data-plots/
+*/cnts-super-plots/
+*/mask-scaled.png
+*/mask.png
+*/mask-small.png
+*/he-scaled.jpg
+*/he.jpg
+*/pixel-size.txt
+*/radius.txt
+*/locs.tsv
+output.log
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Environments ─────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.conda/
+
+# ── Jupyter ──────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS / editor ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+
+# ── Misc large outputs ───────────────────────────────────────────
+merged.tsv
+predicted_aligned.tsv
+predictions_aligned.tsv
+gene_metrics.tsv
+gene_prediction_metrics.tsv
+tempCodeRunnerFile.python
